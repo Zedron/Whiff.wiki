@@ -1,4 +1,4 @@
 Welcome to the Whiff wiki!
 
 Compiled binaries:
-[Whiff-27aabf3.rar](https://www.dropbox.com/s/ibdandxxg6uukg9/Whiff-27aabf3.rar?dl=0)
+[Whiff-829b6ca.rar](https://www.dropbox.com/s/zcuocjbrj4pq6d3/Whiff-829b6ca.rar?dl=0)
